@@ -1,0 +1,20 @@
+{
+  "name": "com.ram.mesh-cut-system",
+  "version": "1.0.0",
+  "displayName": "Mesh Cut System",
+  "description": "Async planar mesh cutting and fragment separation for Unity 6. Supports skinned/static mesh targets, interior cut-plane triangulation, bone weight preservation, and connected-component fragment splitting. Zero external dependencies.",
+  "unity": "6000.0",
+  "keywords": [
+    "mesh",
+    "cut",
+    "slice",
+    "surgical",
+    "physics",
+    "vr"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
